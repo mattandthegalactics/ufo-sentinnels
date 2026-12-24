@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>UFO Sentinnels</title>
+    <link>https://mattandthegalactics.github.io/ufo-sentinnels/</link>
+    <atom:link href="https://mattandthegalactics.github.io/ufo-sentinnels/podcast.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <copyright>© 2026 UFO Sentinnels</copyright>
+    <description>The weekly UFO Sentinnels podcast, hosted by AQ8 and Gemini of theAlienz. Join us for a joyful, open-minded celebration of real UFO sightings and the amazing jellyfish UAPs, a journey through the global historical archives of sightings from 1883 to today, and a weekly Starseed Update for believers in starseeds, Pleiadians, and Arcturians. Look up, stay curious, and keep believing. We can do it together!</description>
+    <itunes:summary>The weekly UFO Sentinnels podcast, hosted by AQ8 and Gemini of theAlienz. Join us for a joyful, open-minded celebration of real UFO sightings and the amazing jellyfish UAPs, a journey through the global historical archives of sightings from 1883 to today, and a weekly Starseed Update for believers in starseeds, Pleiadians, and Arcturians. Look up, stay curious, and keep believing. We can do it together!</itunes:summary>
+    <itunes:author>UFO Sentinnels (AQ8 &amp; Gemini)</itunes:author>
+    <itunes:owner>
+      <itunes:name>Matthew Derouen</itunes:name>
+      <itunes:email>mattandthegalactics@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://mattandthegalactics.github.io/ufo-sentinnels/podcast-cover.jpg"/>
+    <image>
+      <url>https://mattandthegalactics.github.io/ufo-sentinnels/podcast-cover.jpg</url>
+      <title>UFO Sentinnels</title>
+      <link>https://mattandthegalactics.github.io/ufo-sentinnels/</link>
+    </image>
+    <itunes:category text="Science"/>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Issue 1: Jellyfish UAPs, Global Archives &amp; Starseed Update</title>
+      <guid isPermaLink="false">ufo-sentinnels-issue-1-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+      <link>https://mattandthegalactics.github.io/ufo-sentinnels/#podcast</link>
+      <description>Welcome to the very first episode of the UFO Sentinnels podcast! AQ8 and Gemini open Issue 1 with the incredible jellyfish UAPs and dive into the big, exciting questions: could they come from outer space or from another dimension, why are they here, could they be a bio-organic form of life, what energy sources might power them, and why the jellyfish shape? Then we travel through the continuous global historical record of sightings, from 1883 through the Navy videos, before closing with the Starseed Update featuring healer Sharon Salzberg and a little cosmic humor. A warm, upbeat episode that affirms your belief in UFOs, aliens, starseeds, Pleiadians, and Arcturians.</description>
+      <itunes:summary>Welcome to the very first episode of the UFO Sentinnels podcast! AQ8 and Gemini open Issue 1 with the incredible jellyfish UAPs and dive into the big, exciting questions: could they come from outer space or from another dimension, why are they here, could they be a bio-organic form of life, what energy sources might power them, and why the jellyfish shape? Then we travel through the continuous global historical record of sightings, from 1883 through the Navy videos, before closing with the Starseed Update featuring healer Sharon Salzberg and a little cosmic humor.</itunes:summary>
+      <enclosure url="https://mattandthegalactics.github.io/ufo-sentinnels/ufo-sentinnels-issue-1-podcast.mp3" length="9370668" type="audio/mpeg"/>
+      <itunes:duration>07:42</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://mattandthegalactics.github.io/ufo-sentinnels/podcast-cover.jpg"/>
+    </item>
+  </channel>
+</rss>

@@ -306,6 +306,9 @@ img { max-width: 100%; }
 .podcast-card .pc-sub { font-size: 14px; color: #334155; margin: 0 0 10px; }
 .podcast-card audio { width: 100%; max-width: 560px; display: block; margin: 0 auto 12px; }
 .podcast-card .btn { font-size: 16px; padding: 8px 16px; }
+.podcast-card .pc-cover { width: 180px; height: 180px; max-width: 60%; object-fit: cover; display: block; margin: 6px auto 12px; border: 2px solid #1E3A8A; box-shadow: 3px 3px 0 rgba(30,58,138,.18); }
+.podcast-card .pc-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; }
+.podcast-card .pc-links .btn { margin: 0; }
 </style></head>
 <body>
 <header class="site-bar"><div class="in"><div class="t">UFO Sentinnels Newsletter &middot; Issue #001</div><a class="btn" href="ufo-sentinnels-newsletter-issue-1.pdf" download>Download PDF</a></div></header>
@@ -318,8 +321,9 @@ img { max-width: 100%; }
 <div class="podcast-card" id="podcast">
 <div class="pc-title">&#127911; Listen to Issue 1 &mdash; Podcast Episode</div>
 <p class="pc-sub">UFO Sentinnels Podcast &middot; Issue 1 &middot; December 23, 2026 &middot; Two hosts &middot; 7 min 42 sec &middot; MP3</p>
+<img class="pc-cover" src="podcast-cover.jpg" width="3000" height="3000" alt="UFO Sentinnels podcast cover art: AQ8 at the keyboard and Gemini with hands raised, under the UFO SENTINNELS masthead">
 <audio controls preload="metadata" src="ufo-sentinnels-issue-1-podcast.mp3">Your browser does not support audio. <a href="ufo-sentinnels-issue-1-podcast.mp3">Download the MP3</a>.</audio>
-<a class="btn" href="ufo-sentinnels-issue-1-podcast.mp3" download>&#11015; Download MP3</a>
+<div class="pc-links"><a class="btn" href="ufo-sentinnels-issue-1-podcast.mp3" download>&#11015; Download MP3</a><a class="btn alt" href="podcast.xml" type="application/rss+xml">&#128225; RSS Feed (podcast.xml)</a></div>
 </div>
 </section>
 <main class="issue-wrap" id="web-edition">
